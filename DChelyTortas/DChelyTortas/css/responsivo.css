@@ -1,0 +1,395 @@
+/* 8. Media queries: tabletas y celulares */
+@media(max-width:1000px) {
+    .container {
+        width: calc(100% - 48px)
+    }
+
+    .hero-layout {
+        gap: 35px;
+        min-height: 450px
+    }
+
+    .hero-photo {
+        height: 350px
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr))
+    }
+
+    .navigation ul {
+        gap: 28px
+    }
+
+    .about {
+        gap: 40px
+    }
+
+    .contact-layout {
+        gap: 28px
+    }
+}
+
+@media(max-width:760px) {
+    .container {
+        width: calc(100% - 32px)
+    }
+
+    .section {
+        padding-block: 52px
+    }
+
+    .topbar-inner {
+        justify-content: center;
+        min-height: 31px
+    }
+
+    .topbar-inner>span:first-child,
+    .topbar-inner>a {
+        display: none
+    }
+
+    .brand-row {
+        min-height: 82px;
+        gap: 8px;
+        justify-content: space-between
+    }
+
+    .brand {
+        gap: 8px
+    }
+
+    .brand img {
+        width: 57px;
+        height: 57px
+    }
+
+    .brand strong {
+        font-size: 1.55rem
+    }
+
+    .brand small {
+        font-size: .49rem;
+        letter-spacing: .12em
+    }
+
+    .menu-toggle {
+        display: inline-flex
+    }
+
+    .header-order {
+        display: none
+    }
+
+    .navigation {
+        display: none
+    }
+
+    .navigation.is-open {
+        display: block;
+        animation: appear .18s ease
+    }
+
+    .navigation ul {
+        flex-direction: column;
+        gap: 0;
+        padding-block: 8px
+    }
+
+    .navigation a {
+        padding: 12px 14px;
+        border-bottom: 1px solid var(--line)
+    }
+
+    .navigation li:last-child a {
+        border-bottom: 0
+    }
+
+    .hero-layout {
+        grid-template-columns: 1fr;
+        gap: 26px;
+        padding-block: 35px;
+        min-height: auto
+    }
+
+    .hero-copy {
+        text-align: center
+    }
+
+    .hero-copy h1 {
+        font-size: clamp(2.65rem, 9vw, 4rem)
+    }
+
+    .hero-copy p {
+        margin: 16px auto 22px
+    }
+
+    .hero-visual {
+        max-width: 390px;
+        padding-right: 15px
+    }
+
+    .hero-photo {
+        height: 340px
+    }
+
+    .hero-note {
+        bottom: 49px
+    }
+
+    .benefits-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding-block: 16px
+    }
+
+    .benefits-grid span+span {
+        border-left: 0
+    }
+
+    .section-heading {
+        margin-bottom: 26px
+    }
+
+    .catalog-tools {
+        gap: 12px
+    }
+
+    .search-box {
+        width: 100%;
+        min-width: 0
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 13px
+    }
+
+    .product-info {
+        padding: 12px;
+        gap: 7px
+    }
+
+    .product-info h3 {
+        font-size: 1.08rem;
+        min-height: 0
+    }
+
+    .product-info .description {
+        font-size: .78rem
+    }
+
+    .product-tag {
+        font-size: .61rem;
+        left: 7px;
+        top: 7px
+    }
+
+    .product-button {
+        font-size: .73rem;
+        padding: 8px;
+        gap: 5px
+    }
+
+    .product-button .icon {
+        width: 14px
+    }
+
+    .occasion-grid {
+        grid-template-columns: 1fr;
+        gap: 15px
+    }
+
+    .occasion {
+        min-height: 250px
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+        gap: 25px
+    }
+
+    .about-image {
+        max-height: 330px
+    }
+
+    .about-image img {
+        height: 330px
+    }
+
+    .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 24px
+    }
+
+    .contact-copy {
+        padding: 0
+    }
+
+    .form-card {
+        padding: 22px
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 22px
+    }
+
+    .footer-grid>div:first-child {
+        grid-column: 1/-1
+    }
+
+    .footer-bottom {
+        padding-bottom: 80px;
+        align-items: flex-start
+    }
+
+    .floating-help {
+        bottom: 16px;
+        right: 16px;
+        padding: 13px
+    }
+
+    .floating-help span {
+        display: none
+    }
+
+    .dialog-product-grid {
+        grid-template-columns: 1fr
+    }
+
+    .dialog-product-grid>img {
+        height: 240px;
+        min-height: 0;
+        object-position: center 45%
+    }
+
+    .dialog-content {
+        padding: 30px 22px 20px
+    }
+
+    .dialog-content h2 {
+        font-size: 1.85rem
+    }
+}
+
+@media(max-width:410px) {
+    .container {
+        width: calc(100% - 26px)
+    }
+
+    .brand strong {
+        font-size: 1.3rem
+    }
+
+    .brand img {
+        width: 47px;
+        height: 47px
+    }
+
+    .brand small {
+        font-size: .45rem
+    }
+
+    .hero-photo {
+        height: 285px
+    }
+
+    .filters {
+        gap: 5px
+    }
+
+    .filter {
+        font-size: .74rem;
+        padding: 7px 11px
+    }
+
+    .product-grid {
+        gap: 9px
+    }
+
+    .product-info {
+        padding: 10px
+    }
+
+    .product-info h3 {
+        font-size: 1rem
+    }
+
+    .product-button {
+        white-space: normal
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr
+    }
+
+    .footer-bottom {
+        flex-direction: column
+    }
+
+    .cart-row {
+        grid-template-columns: 46px 1fr auto;
+        gap: 8px
+    }
+
+    .cart-row img {
+        width: 46px;
+        height: 50px
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation: none !important;
+        transition: none !important
+    }
+}
+
+@media (max-width: 760px) {
+    .brand-row {
+        display: grid;
+        grid-template-columns: 44px minmax(0, 1fr) 44px;
+        grid-template-areas:
+            "menu marca carrito"
+            "menu marca whatsapp";
+        align-items: center;
+        column-gap: 8px;
+        row-gap: 4px;
+        padding-block: 8px;
+    }
+
+    .brand-row #menu-toggle {
+        grid-area: menu;
+        justify-self: center;
+    }
+
+    .brand-row .brand {
+        grid-area: marca;
+        justify-self: center;
+    }
+
+    .brand-row #open-cart {
+        grid-area: carrito;
+        justify-self: center;
+    }
+
+    .brand-row #whatsapp-flotante {
+        grid-area: whatsapp;
+        position: static;
+        justify-self: center;
+        width: 44px;
+        height: 44px;
+        margin: 0;
+        box-shadow: none;
+    }
+
+    .brand-row #whatsapp-flotante .icon {
+        width: 26px;
+        height: 26px;
+    }
+}

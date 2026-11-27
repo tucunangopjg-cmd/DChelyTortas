@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="D’ChelyTortas, tortas personalizadas y repostería artesanal en Chiclayo.">
+    <title>D’ChelyTortas | Pastelería artesanal</title>
+    <link rel="icon" href="../assets/logo.jpg">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="../css/responsivo.css">
+    <script src="../js/menu.js" defer></script>
+    <script src="../js/ventanas.js" defer></script>
+    <script src="../js/configuracion.js" defer></script>
+    <script src="../js/catalogo.js" defer></script>
+    <script src="../js/boleta.js" defer></script>
+    <script src="../js/formulario.js" defer></script>
+</head>
+
+<body>
+    <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 6h18M3 12h18M3 18h18" />
+        </symbol>
+        <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="m6 6 12 12M18 6 6 18" />
+        </symbol>
+        <symbol id="i-bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 8h14l2 13H3L5 8Z" />
+            <path d="M8 9V6a4 4 0 0 1 8 0v3" />
+        </symbol>
+        <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+            stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="10.5" cy="10.5" r="6.5" />
+            <path d="m16 16 5 5" />
+        </symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 12h15m-6-6 6 6-6 6" />
+        </symbol>
+        <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.8 8.8c0 5-8.8 10-8.8 10s-8.8-5-8.8-10A4.8 4.8 0 0 1 12 6.5a4.8 4.8 0 0 1 8.8 2.3Z" />
+        </symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" />
+            <circle cx="12" cy="10" r="2.5" />
+        </symbol>
+        <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 11a8 8 0 0 1-8 8H8l-5 3 1-6a8 8 0 1 1 17-5Z" />
+            <path d="M8 11h8M8 14h5" />
+        </symbol>
+        <symbol id="i-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="m9 5 7 7-7 7" />
+        </symbol>
+    </svg>
+    <a class="skip-link" href="#contenido">Ir al contenido</a>
+    <!-- GRUPO 1: Encabezado y menú responsivo -->
+    <header id="inicio" class="site-header">
+        <div class="topbar">
+            <div class="container topbar-inner"><span><svg class="icon" aria-hidden="true">
+                        <use href="#i-pin"></use>
+                    </svg> Chiclayo, Perú</span><span>Repostería artesanal · Diseños a pedido</span><a
+                    href="#contacto">Contáctanos <svg class="icon" aria-hidden="true">
+                        <use href="#i-arrow"></use>
+                    </svg></a></div>
+        </div>
+        <div class="container brand-row">
+            <button class="icon-button menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false"
+                aria-controls="navigation" type="button"><svg class="icon" aria-hidden="true">
+                    <use href="#i-menu"></use>
+                </svg></button>
+            <a id="whatsapp-flotante" class="whatsapp-flotante" href="#contacto"
+                aria-label="Consultar al vendedor por WhatsApp" title="Consultar al vendedor por WhatsApp">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    aria-hidden="true">
+                    <path d="M21 11.5a9 9 0 0 1-13.5 7.8L3 20.5l1.3-4.4A9 9 0 1 1 21 11.5Z" />
+                    <path
+                        d="M8.3 7.7c-.8.8-.4 2.7 1.8 5s4.3 2.9 5.2 2l1-1.2-2.4-1.3-.9.8c-1.2-.5-2.2-1.4-2.8-2.7l.8-1-1.3-2.4Z" />
+                </svg>
+            </a>
+            <a class="brand" href="#inicio"><img src="../assets/logo.jpg"
+                    alt="Logo D’ChelyTortas"><span><strong>D’ChelyTortas</strong><small>PASTELERÍA
+                        ARTESANAL</small></span></a>
+            <button class="button primary header-order" type="button" data-help>Programa tu pedido</button>
+            <button class="icon-button bag-button" type="button" id="open-cart"
+                aria-label="Ver selección de pedidos"><svg class="icon" aria-hidden="true">
+                    <use href="#i-bag"></use>
+                </svg><span class="cart-count" id="cart-count">0</span></button>
+        </div>
+        <nav id="navigation" class="navigation" aria-label="Menú principal">
+            <ul class="container">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#productos">Tortas y postres</a></li>
+                <li><a href="#especialidades">Celebraciones</a></li>
+                <li><a href="#contacto">Contáctanos</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="contenido">
+        <!-- GRUPO 2: Banner principal -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="container hero-layout">
+                <div class="hero-copy"><span class="eyebrow">HECHO A MANO · HECHO CON CARIÑO</span>
+                    <h1 id="hero-title">Cada celebración<br>merece algo <em>dulce.</em></h1>
+                    <p>Tortas personalizadas, mesas dulces y bocaditos para transformar tus momentos especiales en
+                        recuerdos inolvidables.</p><a class="button primary" href="#productos">Explorar catálogo <svg
+                            class="icon" aria-hidden="true">
+                            <use href="#i-arrow"></use>
+                        </svg></a><span class="hero-small">♡ Preparado especialmente para ti</span>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-photo"><img id="hero-image" src="../assets/torta-lilo-stitch.webp"
+                            alt="Torta personalizada Lilo y Stitch"></div>
+                    <div class="hero-note"><span>01 / 03</span><strong id="hero-caption">Tortas temáticas</strong></div>
+                    <div class="hero-controls" aria-label="Cambiar imagen destacada"><button class="slide-dot active"
+                            type="button" data-slide="0" aria-label="Tortas temáticas"
+                            aria-pressed="true"></button><button class="slide-dot" type="button" data-slide="1"
+                            aria-label="Celebraciones elegantes" aria-pressed="false"></button><button class="slide-dot"
+                            type="button" data-slide="2" aria-label="Mesas dulces" aria-pressed="false"></button></div>
+                </div>
+            </div>
+        </section>
+        <div class="benefits">
+            <div class="container benefits-grid"><span><svg class="icon" aria-hidden="true">
+                        <use href="#i-heart"></use>
+                    </svg> Elaboración artesanal</span><span><svg class="icon" aria-hidden="true">
+                        <use href="#i-bag"></use>
+                    </svg> Pedidos personalizados</span><span><svg class="icon" aria-hidden="true">
+                        <use href="#i-pin"></use>
+                    </svg> Hecho en Chiclayo</span></div>
+        </div>
+        <!-- GRUPO 3: Catálogo, búsqueda, filtros, tabla -->
+        <section class="section container" id="productos" aria-labelledby="products-title">
+            <div class="section-heading"><span class="eyebrow">NUESTRO CATÁLOGO</span>
+                <h2 id="products-title">Dulces favoritos</h2>
+                <p>Encuentra la creación perfecta para tu próximo evento.</p>
+            </div>
+            <div class="catalog-tools">
+                <div class="filters" role="group" aria-label="Filtrar productos"><button class="filter active"
+                        data-filter="todos" aria-pressed="true" type="button">Todos</button><button class="filter"
+                        data-filter="tortas" aria-pressed="false" type="button">Tortas</button><button class="filter"
+                        data-filter="dulces" aria-pressed="false" type="button">Packs y dulces</button><button
+                        class="filter" data-filter="bocaditos" aria-pressed="false" type="button">Bocaditos</button>
+                </div><label class="search-box"><svg class="icon" aria-hidden="true">
+                        <use href="#i-search"></use>
+                    </svg><input id="search" type="search" placeholder="Buscar producto..."
+                        aria-label="Buscar producto"></label>
+            </div>
+            <p id="results" class="results" role="status">7 productos</p>
+            <div class="product-grid">
+                <article class="product-card" data-id="harry" data-category="tortas" data-price="80" data-unit="unidad">
+                    <button class="product-image" type="button" data-detail aria-label="Ver Torta Harry Potter"><img
+                            src="../assets/torta-harry-potter.webp"
+                            alt="Torta personalizada de Harry Potter con decoración temática" loading="lazy"><span
+                            class="product-tag">Torta temática</span></button>
+                    <div class="product-info">
+                        <h3>Torta Harry Potter</h3>
+                        <p class="description">Torta personalizada en buttercream con temática y topper inspirado en
+                            Harry Potter.</p><span class="price">S/ 80.00</span><button
+                            class="button outline product-button" type="button" data-detail>Ver opciones <svg
+                                class="icon" aria-hidden="true">
+                                <use href="#i-arrow"></use>
+                            </svg></button>
+                    </div>
+                </article>
+                <article class="product-card" data-id="quince" data-category="tortas" data-price="250"
+                    data-unit="unidad">
+                    <button class="product-image" type="button" data-detail
+                        aria-label="Ver Torta 15 años elegancia"><img src="../assets/torta-15-anios.webp"
+                            alt="Torta de tres pisos en tonos azules con decoración elegante para quince años"
+                            loading="lazy"><span class="product-tag">Quince años</span></button>
+                    <div class="product-info">
+                        <h3>Torta 15 años elegancia</h3>
+                        <p class="description">Torta de tres pisos en tonos azules con decoración de corona y pedrería.
+                        </p><span class="price">S/ 250.00</span><button class="button outline product-button"
+                            type="button" data-detail>Ver opciones <svg class="icon" aria-hidden="true">
+                                <use href="#i-arrow"></use>
+                            </svg></button>
+                    </div>
+                </article>
+                <article class="product-card" data-id="stitch" data-category="tortas" data-price="120"
+                    data-unit="unidad">
+                    <button class="product-image" type="button" data-detail
+                        aria-label="Ver Torta Lilo &amp; Stitch"><img src="../assets/torta-lilo-stitch.webp"
+                            alt="Torta de dos pisos con decoración de personajes y colores vivos" loading="lazy"><span
+                            class="product-tag">Diseño personalizado</span></button>
+                    <div class="product-info">
+                        <h3>Torta Lilo &amp; Stitch</h3>
+                        <p class="description">Colorido diseño de dos pisos con temática hawaiana y figuras decorativas.
+                        </p><span class="price">S/ 120.00</span><button class="button outline product-button"
+                            type="button" data-detail>Ver opciones <svg class="icon" aria-hidden="true">
+                                <use href="#i-arrow"></use>
+                            </svg></button>
+                    </div>
+                </article>
+                <article class="product-card" data-id="calamar" data-category="tortas" data-price="180"
+                    data-unit="unidad">
+                    <button class="product-image" type="button" data-detail
+                        aria-label="Ver Torta Juego del Calamar"><img src="../assets/torta-juego-del-calamar.webp"
+                            alt="Torta personalizada con figuras y decoración temática colorida" loading="lazy"><span
+                            class="product-tag">Torta temática</span></button>
+                    <div class="product-info">
+                        <h3>Torta Juego del Calamar</h3>
+                        <p class="description">Torta de varios pisos con muñecos y detalles decorativos modelados.</p>
+                        <span class="price">S/ 180.00</span><button class="button outline product-button" type="button"
+                            data-detail>Ver opciones <svg class="icon" aria-hidden="true">
+                                <use href="#i-arrow"></use>
+                            </svg></button>
+                    </div>
+                </article>
+                <article class="product-card" data-id="dulces" data-category="dulces" data-price="65" data-unit="pack">
+                    <button class="product-image" type="button" data-detail aria-label="Ver Pack dulces temáticos"><img
+                            src="../assets/pack-dulces-tematicos.webp"
+                            alt="Dulces temáticos decorados con símbolos y colores para una fiesta" loading="lazy"><span
+                            class="product-tag">Mesa dulce</span></button>
+                    <div class="product-info">
+                        <h3>Pack dulces temáticos</h3>
+                        <p class="description">Manzanas acarameladas, paletas y cupcakes personalizados para
+                            complementar tu celebración.</p><span class="price">S/ 65.00</span><button
+                            class="button outline product-button" type="button" data-detail>Ver opciones <svg
+                                class="icon" aria-hidden="true">
+                                <use href="#i-arrow"></use>
+                            </svg></button>
+                    </div>
+                </article>
+                <article class="product-card" data-id="fiesta" data-category="dulces" data-price="8" data-unit="unidad">
+                    <button class="product-image" type="button" data-detail aria-label="Ver Pack fiesta infantil"><img
+                            src="../assets/pack-fiesta-infantil.webp"
+                            alt="Cajas individuales con cupcakes y productos para una fiesta infantil"
+                            loading="lazy"><span class="product-tag">Fiesta infantil</span></button>
+                    <div class="product-info">
+                        <h3>Pack fiesta infantil</h3>
+                        <p class="description">Cajitas individuales con cupcakes temáticos, bocaditos y bebida.</p><span
+                            class="price">S/ 8.00 c/u</span><button class="button outline product-button" type="button"
+                            data-detail>Ver opciones <svg class="icon" aria-hidden="true">
+                                <use href="#i-arrow"></use>
+                            </svg></button>
+                    </div>
+                </article>
+                <article class="product-card" data-id="catering" data-category="bocaditos" data-price="45"
+                    data-unit="ciento">
+                    <button class="product-image" type="button" data-detail aria-label="Ver Catering y bocaditos"><img
+                            src="../assets/catering-bocaditos.webp"
+                            alt="Variedad de bocaditos dulces y salados ordenados en bandejas" loading="lazy"><span
+                            class="product-tag">Eventos</span></button>
+                    <div class="product-info">
+                        <h3>Catering y bocaditos</h3>
+                        <p class="description">Mini hamburguesas, alitas, tartaletas de fruta, fresas bañadas en
+                            chocolate y más.</p><span class="price">S/ 45.00 x ciento</span><button
+                            class="button outline product-button" type="button" data-detail>Ver opciones <svg
+                                class="icon" aria-hidden="true">
+                                <use href="#i-arrow"></use>
+                            </svg></button>
+                    </div>
+                </article>
+            </div>
+            <p id="empty-products" class="empty" hidden>No encontramos productos. Prueba otra búsqueda o categoría.</p>
+            <p class="price-note">* Precios referenciales. El importe final depende del tamaño, sabor, cantidad y
+                personalización.</p>
+            <details class="price-details">
+                <summary>Ver tabla de precios referenciales</summary>
+                <div class="table-wrap" tabindex="0" role="region" aria-label="Tabla de precios">
+                    <table class="price-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Producto</th>
+                                <th scope="col">Descripción</th>
+                                <th scope="col">Precio referencial</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Torta Harry Potter</th>
+                                <td>Torta personalizada en buttercream y topper temático.</td>
+                                <td>S/ 80.00</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Torta 15 años elegancia</th>
+                                <td>Torta de tres pisos en tonos azules.</td>
+                                <td>S/ 250.00</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Torta Lilo &amp; Stitch</th>
+                                <td>Diseño de dos pisos con figuras decorativas.</td>
+                                <td>S/ 120.00</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Torta Juego del Calamar</th>
+                                <td>Torta temática con figuras modeladas.</td>
+                                <td>S/ 180.00</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Pack dulces temáticos</th>
+                                <td>Manzanas acarameladas, paletas y cupcakes.</td>
+                                <td>S/ 65.00</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Pack fiesta infantil</th>
+                                <td>Cajitas con cupcakes, bocaditos y bebida.</td>
+                                <td>S/ 8.00 c/u</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Catering y bocaditos</th>
+                                <td>Selección de bocaditos dulces y salados.</td>
+                                <td>S/ 45.00 x 100 Unidades</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </details>
+        </section>
+        <!-- GRUPO 4: Especialidades y presentación -->
+        <section class="occasions section" id="especialidades">
+            <div class="container">
+                <div class="section-heading"><span class="eyebrow">PARA CADA MOMENTO</span>
+                    <h2>Una creación para cada ocasión</h2>
+                    <p>Personalizamos los detalles de tu celebración.</p>
+                </div>
+                <div class="occasion-grid">
+                    <a href="#productos" class="occasion" data-category-link="tortas"><img
+                            src="../assets/torta-15-anios.webp" alt="Torta elegante para quince años"
+                            loading="lazy"><span><strong>Celebraciones</strong>Ver tortas <svg class="icon"
+                                aria-hidden="true">
+                                <use href="#i-arrow"></use>
+                            </svg></span></a>
+                    <a href="#productos" class="occasion" data-category-link="dulces"><img
+                            src="../assets/pack-dulces-tematicos.webp" alt="Mesa dulce personalizada"
+                            loading="lazy"><span><strong>Mesas dulces</strong>Ver packs <svg class="icon"
+                                aria-hidden="true">
+                                <use href="#i-arrow"></use>
+                            </svg></span></a>
+                    <a href="#productos" class="occasion" data-category-link="bocaditos"><img
+                            src="../assets/catering-bocaditos.webp" alt="Bocaditos variados"
+                            loading="lazy"><span><strong>Eventos</strong>Ver bocaditos <svg class="icon"
+                                aria-hidden="true">
+                                <use href="#i-arrow"></use>
+                            </svg></span></a>
+                </div>
+            </div>
+        </section>
+        <section class="section container about" id="nosotros">
+            <div class="about-image"><img src="../assets/torta-harry-potter.webp"
+                    alt="Torta temática hecha por D’ChelyTortas" loading="lazy"></div>
+            <div><span class="eyebrow">NUESTRA HISTORIA</span>
+                <h2>Pequeños detalles, grandes momentos.</h2>
+                <p>Somos D’ChelyTortas, una pastelería artesanal de Chiclayo dedicada a elaborar tortas personalizadas,
+                    postres y bocaditos para cumpleaños, matrimonios, bautizos y otros eventos.</p>
+                <p><strong>Misión:</strong> ofrecer repostería de calidad, con ingredientes frescos y diseños
+                    personalizados.</p>
+                <p><strong>Visión:</strong> ser una de las pastelerías preferidas de Chiclayo, fortaleciendo nuestra
+                    presencia digital y atención al cliente.</p><button class="button primary" type="button"
+                    data-help>¿Cómo hacer un pedido? <svg class="icon" aria-hidden="true">
+                        <use href="#i-arrow"></use>
+                    </svg></button>
+            </div>
+        </section>
+        <!-- GRUPO 5: Formulario de consulta -->
+        <section class="contact section" id="contacto">
+            <div class="container contact-layout">
+                <div class="contact-copy"><span class="eyebrow">DISEÑEMOS ALGO ESPECIAL</span>
+                    <h2>Cuéntanos tu idea.</h2>
+                    <p>Elige tus productos, indica cuándo será tu celebración y prepara una consulta para coordinar tu
+                        pedido a domicilio.</p>
+                    <div class="contact-location"><svg class="icon" aria-hidden="true">
+                            <use href="#i-pin"></use>
+                        </svg> <strong>Chiclayo, Perú</strong></div>
+                    <p class="small">Los pedidos se pueden consultar por correo electrónico. Los precios son
+                        referenciales.</p>
+                </div>
+                <form id="contact-form" class="form-card">
+                    <h3>Prepara tu consulta</h3>
+                    <p class="small">* Campos obligatorios</p>
+                    <div class="form-grid"><label>Nombre completo *<input name="nombre" type="text" autocomplete="name"
+                                required maxlength="80" placeholder="Tu nombre"></label><label>Correo electrónico
+                            *<input name="correo" type="email" autocomplete="email" required maxlength="120"
+                                placeholder="nombre@correo.com"></label><label>Celular de contacto (opcional)<input
+                                name="celular" type="tel" autocomplete="tel" maxlength="24"
+                                placeholder="987 654 321"></label><label>Fecha del evento<input name="fecha"
+                                id="event-date" type="date"></label><label class="full">Distrito o dirección de entrega
+                            a domicilio (opcional)<input name="direccion" maxlength="160"
+                                placeholder="Chiclayo o distrito"><span class="small">Solo entregas a domicilio. El
+                                costo se coordinará con el negocio.</span></label>
+                        <fieldset class="full order-selection">
+                            <legend>Productos de tu pedido</legend>
+                            <p class="small">Tu bolsa y esta lista se actualizan juntas. Puedes agregar varios productos
+                                o cambiar sus cantidades.</p>
+                            <div class="order-add"><label>Agregar producto<select id="product-select">
+                                        <option value="">Elige un producto</option>
+                                        <option value="harry">Torta Harry Potter</option>
+                                        <option value="quince">Torta 15 años elegancia</option>
+                                        <option value="stitch">Torta Lilo &amp; Stitch</option>
+                                        <option value="calamar">Torta Juego del Calamar</option>
+                                        <option value="dulces">Pack dulces temáticos</option>
+                                        <option value="fiesta">Pack fiesta infantil</option>
+                                        <option value="catering">Catering y bocaditos</option>
+                                    </select></label><label>Cantidad<input id="order-quantity" type="number" min="1"
+                                        max="100" step="1" value="1"></label><button class="button outline"
+                                    type="button" id="order-add">Agregar</button></div>
+                            <p id="order-message" class="small" role="status"></p>
+                            <div id="selected-summary" aria-live="polite"></div>
+                            <p class="small">Si no agregas productos, puedes solicitar una cotización personalizada en
+                                los detalles.</p>
+                        </fieldset><label class="full">Detalles del pedido *<textarea name="mensaje" rows="4" required
+                                maxlength="1000"
+                                placeholder="Diseño, sabor, porciones, presupuesto..."></textarea></label>
+                    </div><button class="button primary full-button" type="submit">Generar boleta de pedido <svg
+                            class="icon" aria-hidden="true">
+                            <use href="#i-arrow"></use>
+                        </svg></button>
+                    <p class="small">Después de revisar la consulta podrás enviar la boleta por correo y descargarla
+                        como imagen.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+    <!-- GRUPO 6: Pie de página y botón flotante de ayuda -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div><a class="brand footer-brand" href="#inicio"><img src="../assets/logo.jpg"
+                        alt="Logo D’ChelyTortas"><span><strong>D’ChelyTortas</strong><small>PASTELERÍA
+                            ARTESANAL</small></span></a>
+                <p>Pequeños detalles, grandes momentos.</p>
+            </div>
+            <div>
+                <h3>Explora</h3><a href="#productos">Catálogo</a><a href="#especialidades">Celebraciones</a><a
+                    href="#nosotros">Nosotros</a>
+            </div>
+            <div>
+                <h3>Consultas</h3><a href="#contacto">Formulario</a><button class="text-button" type="button"
+                    data-help>Cómo hacer un pedido</button><span>Chiclayo, Perú</span>
+            </div>
+        </div>
+        <div class="container footer-bottom"><span>© <span id="year">2026</span> D’ChelyTortas · Pastelería
+                artesanal</span><a href="#inicio">Volver arriba ↑</a></div>
+    </footer>
+    <div id="toast" class="toast" role="status" hidden></div>
+    <!-- GRUPO 7: Ventanas flotantes nativas (dialog) -->
+    <dialog id="product-dialog" class="dialog product-dialog" aria-labelledby="product-title"><button
+            class="dialog-close icon-button" type="button" data-close aria-label="Cerrar detalle"><svg class="icon"
+                aria-hidden="true">
+                <use href="#i-close"></use>
+            </svg></button>
+        <div class="dialog-product-grid"><img id="detail-image" src="../assets/logo.jpg" alt="">
+            <div class="dialog-content"><span id="detail-tag" class="eyebrow"></span>
+                <h2 id="product-title"></h2>
+                <p id="detail-description"></p><strong id="detail-price" class="detail-price"></strong><label
+                    for="quantity">Cantidad (<span id="detail-unit"></span>)</label><input id="quantity" type="number"
+                    min="1" max="100" step="1" value="1">
+                <p id="detail-total" class="small"></p><button class="button primary full-button" id="add-product"
+                    type="button">Agregar a mi selección</button>
+                <p class="small">Precio referencial, sujeto a confirmación.</p>
+            </div>
+        </div>
+    </dialog>
+    <a id="cart-whatsapp" class="button full-button whatsapp" target="_blank" rel="noopener noreferrer" hidden>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M21 11.5a9 9 0 0 1-13.5 7.8L3 20.5l1.3-4.4A9 9 0 1 1 21 11.5Z" />
+            <path
+                d="M8.3 7.7c-.8.8-.4 2.7 1.8 5s4.3 2.9 5.2 2l1-1.2-2.4-1.3-.9.8c-1.2-.5-2.2-1.4-2.8-2.7l.8-1-1.3-2.4Z" />
+        </svg>
+        Consultar mi selección por WhatsApp
+    </a>
+
+    <p id="whatsapp-info" class="small" hidden>
+        El WhatsApp de la pastelería está pendiente de configuración.
+    </p>
+    <dialog id="cart-dialog" class="dialog" aria-labelledby="cart-title"><button class="dialog-close icon-button"
+            type="button" data-close aria-label="Cerrar selección"><svg class="icon" aria-hidden="true">
+                <use href="#i-close"></use>
+            </svg></button>
+        <div class="dialog-content"><span class="eyebrow">TU CELEBRACIÓN</span>
+            <h2 id="cart-title">Mi selección</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total"><strong>Total referencial</strong><strong id="cart-total">S/ 0.00</strong></div>
+            <button class="button primary full-button" id="cart-continue" type="button">Preparar
+                consulta</button><button class="text-button" id="cart-clear" type="button">Vaciar selección</button>
+            <p class="small">La selección se mantiene en memoria hasta recargar la página.</p>
+        </div>
+    </dialog>
+    <dialog id="help-dialog" class="dialog" aria-labelledby="help-title"><button class="dialog-close icon-button"
+            type="button" data-close aria-label="Cerrar ayuda"><svg class="icon" aria-hidden="true">
+                <use href="#i-close"></use>
+            </svg></button>
+        <div class="dialog-content"><span class="eyebrow">ESTAMOS PARA AYUDARTE</span>
+            <h2 id="help-title">¿Cómo hacer un pedido?</h2>
+            <ol class="steps">
+                <li><strong>Elige tu inspiración.</strong> Revisa el catálogo y agrega los productos que te interesan.
+                </li>
+                <li><strong>Personaliza tu idea.</strong> Indica fecha, diseño, sabor y cantidad en el formulario.</li>
+                <li><strong>Prepara tu consulta.</strong> Revisa y envía la consulta por correo electrónico.</li>
+            </ol><a class="button primary full-button" href="#contacto" data-close-link>Ir al formulario <svg
+                    class="icon" aria-hidden="true">
+                    <use href="#i-arrow"></use>
+                </svg></a>
+            <p class="small">Recibirás el detalle de tu pedido en el correo que indiques.</p>
+        </div>
+    </dialog>
+    <dialog id="summary-dialog" class="dialog receipt-dialog" aria-labelledby="summary-title">
+        <button class="dialog-close icon-button" type="button" data-close aria-label="Cerrar boleta"><svg class="icon"
+                aria-hidden="true">
+                <use href="#i-close"></use>
+            </svg></button>
+        <div class="dialog-content">
+            <span class="eyebrow">UN DULCE MOMENTO</span>
+            <h2 id="summary-title">Tu boleta de pedido</h2>
+            <p class="small">Revisa los datos antes de enviar. Los importes son referenciales.</p>
+            <img id="receipt-preview" class="receipt-preview" alt="Vista previa de la boleta de pedido" hidden>
+            <div class="delivery-options">
+                <h3>Recibe tu boleta por correo</h3>
+                <div class="email-send-box">
+                    <label for="email-destination">Correo electrónico del cliente</label>
+                    <input id="email-destination" type="email" readonly aria-readonly="true">
+                    <label class="permission-label" for="email-permission"><input type="checkbox" id="email-permission">
+                        Deseo recibir el detalle de mi pedido en este correo.</label>
+                    <button class="button primary full-button" id="send-email-order" type="button" disabled>Enviar
+                        boleta por correo</button>
+                </div>
+                <p class="send-status small" id="send-status" role="status" aria-live="polite"></p>
+                <button class="button outline full-button" type="button" id="download-summary" disabled>Descargar boleta
+                    (.png)</button>
+                <button class="text-button" type="button" data-close>Seguir editando</button>
+            </div>
+        </div>
+    </dialog>
+</body>
+
+</html>

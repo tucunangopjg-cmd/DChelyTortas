@@ -1,0 +1,89 @@
+/* 2. Encabezado y navegación */
+.topbar{background:var(--blush);color:var(--pink-dark);font-size:.76rem}.topbar-inner{display:flex;justify-content:space-between;align-items:center;min-height:34px;gap:16px}.topbar .icon{width:15px;height:15px}.brand-row{display:flex;align-items:center;gap:22px;min-height:112px;position:relative}.brand{display:inline-flex;align-items:center;gap:13px}.brand img{width:87px;height:87px;border-radius:50%;object-fit:cover}.brand strong{display:block;font-family:var(--heading);font-weight:400;font-size:2rem;line-height:1.05;color:var(--ink)}.brand small{display:block;font-size:.61rem;letter-spacing:.19em;margin-top:6px;color:var(--pink-dark)}.header-order{margin-left:auto}.bag-button{position:relative}.cart-count{background:var(--pink-dark);color:white;border-radius:100px;min-width:19px;height:19px;font-size:11px;display:grid;place-items:center;position:absolute;top:0;right:0}.menu-toggle{display:none}.navigation{border-block:1px solid var(--line)}.navigation ul{list-style:none;padding:0;display:flex;justify-content:center;gap:42px}.navigation a{display:block;padding:13px 0;font-size:.91rem;font-weight:600;transition:color .2s}.navigation a:hover{color:var(--pink-dark)}
+/* 3. Portada y carrusel */
+.hero{background:var(--cream);overflow:hidden}.hero-layout{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;min-height:510px;gap:65px;padding-block:45px}.hero-copy h1{font-size:clamp(3.15rem,5.8vw,5.3rem)}.hero-copy h1 em{color:var(--pink);font-weight:400}.hero-copy p{max-width:500px;margin:23px 0 26px;font-size:1.04rem}.hero-small{display:block;margin-top:17px;font-size:.83rem;color:var(--pink-dark)}.hero-visual{position:relative;padding:0 22px 35px 5px;max-width:490px;justify-self:center;width:100%}.hero-photo{height:400px;overflow:hidden;border-radius:48% 48% 12px 12px;background:#edddd7;box-shadow:var(--shadow)}.hero-photo img{height:100%;width:100%;object-fit:cover;object-position:center 48%}.hero-note{position:absolute;right:0;bottom:54px;background:white;padding:12px 22px;border:1px solid var(--line);box-shadow:var(--shadow)}.hero-note span{font-size:.7rem;color:var(--pink-dark);letter-spacing:.12em;display:block}.hero-note strong{font-family:var(--heading);font-size:1.1rem;font-weight:400}.hero-controls{display:flex;align-items:center;justify-content:center;gap:9px;position:absolute;bottom:6px;left:0;right:0}.slide-dot{width:11px;height:11px;padding:0;border-radius:50%;border:1px solid var(--pink);background:transparent;position:relative}.slide-dot::after{content:'';position:absolute;inset:-9px}.slide-dot.active{background:var(--pink)}.benefits{border-bottom:1px solid var(--line)}.benefits-grid{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;padding-block:18px}.benefits-grid span{display:flex;justify-content:center;gap:10px;align-items:center;font-size:.87rem;color:var(--muted)}.benefits-grid span+span{border-left:1px solid var(--line)}.benefits .icon{color:var(--pink)}
+/* 4. Catálogo, búsqueda, filtros, tarjetas y tabla */
+.section-heading{text-align:center;max-width:720px;margin:0 auto 34px}.section-heading p{margin-top:12px}.catalog-tools{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter{background:white;border:1px solid var(--line);border-radius:30px;padding:8px 18px;font-size:.84rem;font-weight:600;transition:background .2s,color .2s}.filter.active,.filter:hover{background:var(--pink-dark);color:white;border-color:var(--pink-dark)}.search-box{display:flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:5px;padding:0 12px;min-width:240px;color:var(--muted)}.search-box input{border:0;padding:10px 0;outline-offset:2px;background:transparent}.search-box .icon{width:19px}.results{font-size:.8rem;margin:14px 0}.product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 20px}.product-card{border:1px solid var(--line);border-radius:7px;overflow:hidden;display:flex;flex-direction:column;background:white;transition:box-shadow .2s,transform .2s}.product-card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}.product-image{position:relative;display:block;padding:0;width:100%;border:0;background:var(--cream);overflow:hidden;aspect-ratio:4/4.6}.product-image img{width:100%;height:100%;object-fit:cover;transition:transform .45s}.product-image:hover img{transform:scale(1.055)}.product-tag{position:absolute;top:12px;left:11px;background:white;padding:5px 9px;border-radius:3px;font-size:.68rem;color:var(--pink-dark);font-weight:700}.product-info{padding:18px;display:flex;flex-direction:column;flex:1;gap:9px}.product-info h3{font-family:var(--heading);font-weight:400;font-size:1.22rem;min-height:2.65rem}.description{font-size:.82rem;line-height:1.5;flex:1}.price{font-weight:700;color:var(--pink-dark);font-size:1.02rem;margin-top:5px}.product-button{font-size:.8rem;padding:9px 12px;margin-top:3px;justify-content:space-between;min-height:42px}.product-button .icon{width:18px}.price-note{font-size:.81rem;margin-top:24px}.price-details{margin-top:22px;border:1px solid var(--line);border-radius:6px;padding:15px 19px}.price-details summary{cursor:pointer;font-weight:700;color:var(--pink-dark)}.table-wrap{overflow-x:auto;margin-top:15px}.price-table{width:100%;border-collapse:collapse;font-size:.86rem;min-width:560px}.price-table caption{text-align:left;margin-bottom:10px;color:var(--muted)}.price-table th,.price-table td{text-align:left;border-bottom:1px solid var(--line);padding:12px}.price-table thead{background:var(--blush)}.empty{text-align:center;padding:35px;background:var(--cream)}
+/* 5. Especialidades, nosotros y formulario */
+.occasions{background:var(--blush)}.occasion-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:23px}.occasion{position:relative;overflow:hidden;border-radius:6px;min-height:310px;background:var(--cream)}.occasion img{width:100%;height:100%;position:absolute;object-fit:cover;transition:transform .4s}.occasion:hover img{transform:scale(1.06)}.occasion span{position:absolute;bottom:0;left:0;right:0;color:white;display:block;padding:38px 20px 19px;background:linear-gradient(transparent,#2c1822e8);font-size:.83rem}.occasion strong{display:block;font-family:var(--heading);font-size:1.8rem;font-weight:400;margin-bottom:4px}.occasion .icon{width:16px}.about{display:grid;grid-template-columns: .8fr 1fr;gap:75px;align-items:center}.about-image{overflow:hidden;border-radius:8px 100px 8px 8px;max-height:420px}.about-image img{width:100%;height:420px;object-fit:cover;object-position:center 53%}.about p{margin:16px 0}.about .button{margin-top:8px}.contact{background:var(--cream)}.contact-layout{display:grid;grid-template-columns:.7fr 1.3fr;gap:64px;align-items:start}.contact-copy{padding-top:18px}.contact-copy p{margin-top:18px}.contact-location{display:flex;gap:9px;align-items:center;margin-top:24px;color:var(--pink-dark)}.form-card{background:white;padding:30px;border:1px solid var(--line);border-radius:8px;box-shadow:var(--shadow)}.form-card h3{font-family:var(--heading);font-size:1.7rem;font-weight:400}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-block:18px}.form-grid label,.dialog label{font-size:.86rem;font-weight:600;display:block}.form-grid label input,.form-grid label select,.form-grid label textarea{display:block;margin-top:6px;font-weight:400}.full{grid-column:1/-1}.form-card .full-button{margin:10px 0}
+/* 6. Pie de página, ayuda flotante y notificaciones */
+.footer{background:#f6e8e8;padding-top:40px}.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:30px;padding-bottom:28px}.footer-brand img{width:62px;height:62px}.footer-brand strong{font-size:1.5rem}.footer-grid p{margin-top:12px;font-size:.83rem}.footer-grid h3{font-size:.88rem;color:var(--pink-dark);margin-bottom:12px}.footer-grid>div:not(:first-child){display:flex;flex-direction:column;align-items:flex-start;gap:6px;font-size:.86rem}.footer-bottom{display:flex;justify-content:space-between;gap:12px;align-items:center;border-top:1px solid #dac4c4;padding-block:16px;font-size:.78rem;color:var(--muted)}.floating-help{position:fixed;bottom:22px;right:22px;z-index:5;background:var(--pink-dark);color:white;border:0;border-radius:30px;padding:12px 18px;display:flex;align-items:center;gap:8px;box-shadow:0 5px 20px #55213640;font-size:.83rem;font-weight:600}.floating-help:hover{background:var(--pink)}.toast{position:fixed;bottom:85px;right:22px;z-index:8;background:var(--ink);color:white;padding:12px 18px;border-radius:6px;box-shadow:var(--shadow);max-width:min(360px,calc(100% - 44px))}
+/* 7. Ventanas flotantes: dialog, fondo, carrito y resumen */
+.dialog{border:0;border-radius:12px;padding:0;width:min(510px,calc(100% - 32px));max-height:calc(100% - 40px);overflow:auto;position:fixed;background:white;color:var(--ink);box-shadow:0 25px 80px #21101855}.dialog[open]{animation:appear .22s ease-out}.dialog::backdrop{background:#2b1823a0;backdrop-filter:blur(3px)}.dialog-close{position:absolute;right:10px;top:10px;z-index:2;background:white;box-shadow:0 2px 12px #0001}.dialog-content{padding:36px 28px 26px}.dialog-content h2{font-size:2.1rem;margin-bottom:15px;max-width:92%}.dialog-content p{margin-bottom:14px}.dialog-content label{margin:18px 0 5px}.dialog-content input{max-width:125px}.dialog-content .button{margin:12px 0}.product-dialog{width:min(790px,calc(100% - 32px))}.dialog-product-grid{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}.dialog-product-grid>img{width:100%;height:100%;max-height:530px;object-fit:cover;min-height:340px}.detail-price{color:var(--pink-dark);font-size:1.25rem}.cart-row{display:grid;grid-template-columns:60px 1fr auto;gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}.cart-row img{width:60px;height:65px;object-fit:cover;border-radius:4px}.cart-row strong{display:block;font-size:.9rem}.cart-row span{font-size:.8rem;color:var(--muted)}.cart-qty{display:flex;align-items:center;gap:8px;margin-top:6px}.cart-qty button{width:32px;height:32px;background:var(--cream);border:1px solid var(--line);border-radius:4px}.cart-remove{font-size:.73rem;padding:5px}.cart-total{display:flex;justify-content:space-between;gap:10px;margin-top:20px}.steps{padding-left:23px;color:var(--muted)}.steps li{margin-bottom:12px}.steps strong{color:var(--ink)}.summary-text{font: .9rem/1.6 var(--body);white-space:pre-wrap;overflow-wrap:anywhere;border:1px solid var(--line);background:var(--cream);padding:15px;border-radius:6px;max-height:310px;overflow:auto}.dialog-open{overflow:hidden}@keyframes appear{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
+
+/* Envío de pedidos: botones y correo de destino en el resumen. */
+.delivery-options{border-top:1px solid var(--line);padding-top:18px;margin-top:15px}
+.delivery-options h3{font-family:var(--heading);font-size:1.4rem;font-weight:400;margin-bottom:12px}
+.dialog-content .delivery-options .button{margin:9px 0;width:100%}
+.email-send-box{border:1px solid var(--line);padding:13px 14px 10px;border-radius:7px;margin-top:12px}
+.email-send-box label{margin:3px 0 6px}
+.dialog-content .email-send-box input[type="email"]{width:100%;max-width:none}
+.email-send-box .permission-label{display:flex;align-items:flex-start;gap:8px;font-size:.78rem;font-weight:400;line-height:1.4;margin-top:12px}
+.email-send-box input[type="checkbox"]{width:17px;height:17px;flex:0 0 17px;min-width:17px;margin:1px 0 0;accent-color:var(--pink-dark)}
+.send-status{min-height:22px;margin:10px 0!important}
+.send-status.send-error{color:#ad1e32}
+.receipt-dialog{width:min(740px,calc(100% - 24px))}
+.receipt-preview{width:100%;height:auto;border:1px solid var(--line);border-radius:12px;background:var(--cream);box-shadow:0 8px 26px #83334b13}
+.email-send-box input[readonly]{background:var(--cream);color:var(--muted)}
+
+/* Selección de varios productos dentro del formulario */
+.order-selection{min-width:0;border:1px solid var(--line);border-radius:8px;padding:14px;margin:0;background:var(--cream)}
+.order-selection legend{padding:0 8px;color:var(--pink-dark);font-weight:700;font-size:.98rem}
+.order-add{display:grid;grid-template-columns:minmax(0,1fr) 80px auto;gap:8px;align-items:end;margin:12px 0 8px}
+.order-add .button{padding:10px 12px;min-height:47px}
+#order-message{color:var(--pink-dark);margin-bottom:8px}
+#selected-summary{overflow-x:auto;margin:10px 0}
+.order-table{width:100%;border-collapse:collapse;font-size:.82rem;background:white}
+.order-table th{background:var(--blush);color:var(--pink-dark);text-align:left;font-size:.75rem}
+.order-table th,.order-table td{padding:9px 5px;border-bottom:1px solid var(--line);vertical-align:middle}
+.order-table td small{display:block;color:var(--muted);font-size:.7rem}
+.order-table td:nth-child(3){white-space:nowrap}
+.order-table input{width:59px;padding:6px 3px;text-align:center;font-size:.82rem}
+.order-table .text-button{font-size:.75rem}
+.order-total{display:flex;justify-content:space-between;gap:8px;background:var(--blush);padding:10px;color:var(--pink-dark);border-radius:0 0 5px 5px;font-size:.88rem}
+@media(max-width:480px){.order-add{grid-template-columns:minmax(0,1fr) 70px}.order-add .button{grid-column:1/-1}.order-selection{padding:9px}.order-table td,.order-table th{padding:7px 4px}.order-table input{width:49px}}
+/*estilos para whatsapp*/
+.whatsapp {
+    background: #166344;
+    color: white;
+    margin-top: .65rem;
+}
+
+.whatsapp[hidden] {
+    display: none;
+}
+
+.whatsapp-flotante {
+    position: fixed;
+    right: max(18px, env(safe-area-inset-right));
+    top: max(625px, env(safe-area-inset-top));
+    z-index: 6;
+    display: grid;
+    place-items: center;
+    width: 56px;
+    height: 56px;
+    color: white;
+    background: #25D366;
+    border: 2px solid white;
+    border-radius: 50%;
+    box-shadow: 0 3px 12px #0004;
+}
+
+.whatsapp-flotante .icon {
+    width: 34px;
+    height: 34px;
+    fill: none;
+}
+
+.whatsapp-flotante:hover {
+    background: #25D366;
+}
+
+.whatsapp-flotante:focus-visible {
+    outline: 3px solid #172820;
+    outline-offset: 2px;
+}
+#whatsapp-flotante svg path:nth-of-type(2) {
+    fill: white;
+    stroke: none;
+}

@@ -1,0 +1,37 @@
+<div style="margin:0;background:#f9eaf0;padding:20px 8px;font-family:Arial,sans-serif;color:#392a2b;">
+  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:640px;margin:auto;background:#fffaf6;border:1px solid #eadbd7;border-radius:16px;overflow:hidden;">
+    <tr><td style="background:#a84964;height:9px;font-size:0;">&nbsp;</td></tr>
+    <tr><td align="center" style="padding:26px 18px 20px;">
+      <div style="font-size:25px;color:#a84964;">&#9825; &nbsp; &#9825; &nbsp; &#9825;</div>
+      <div style="font-size:13px;letter-spacing:3px;color:#83334b;font-weight:bold;">D’CHELY TORTAS</div>
+      <div style="font: bold 34px Georgia,serif;color:#83334b;margin:8px 0;">Boleta de pedido</div>
+      <div style="font-size:14px;color:#705e5c;">Pastelería artesanal · Chiclayo, Perú</div>
+    </td></tr>
+    <tr><td style="padding:0 18px 18px;">
+      <table role="presentation" width="100%" cellpadding="10" cellspacing="0" style="background:#f9eaf0;border-radius:8px;font-size:13px;color:#83334b;"><tr><td><strong>{{numero}}</strong></td><td align="right">{{emision}}</td></tr></table>
+      <p style="font-size:15px;line-height:1.5;">Hola, <strong>{{nombre}}</strong>. Gracias por elegirnos. Este es el detalle de tu solicitud de pedido.</p>
+      <div style="font:bold 22px Georgia,serif;color:#83334b;margin:20px 0 10px;">Datos del cliente</div>
+      <table role="presentation" width="100%" cellspacing="0" cellpadding="8" style="border:1px solid #eadbd7;background:#ffffff;font-size:13px;table-layout:fixed;word-wrap:break-word;overflow-wrap:anywhere;">
+        <tr><td width="35%" style="color:#705e5c;">Cliente</td><td>{{nombre}}</td></tr>
+        <tr><td style="border-top:1px solid #eadbd7;color:#705e5c;">Correo</td><td style="border-top:1px solid #eadbd7;">{{correo_cliente}}</td></tr>
+        <tr><td style="border-top:1px solid #eadbd7;color:#705e5c;">Celular</td><td style="border-top:1px solid #eadbd7;">{{celular}}</td></tr>
+        <tr><td style="border-top:1px solid #eadbd7;color:#705e5c;">Fecha del evento</td><td style="border-top:1px solid #eadbd7;">{{fecha}}</td></tr>
+        <tr><td style="border-top:1px solid #eadbd7;color:#705e5c;">Entrega</td><td style="border-top:1px solid #eadbd7;">A domicilio</td></tr>
+        <tr><td style="border-top:1px solid #eadbd7;color:#705e5c;">Dirección</td><td style="border-top:1px solid #eadbd7;">{{direccion}}</td></tr>
+      </table>
+      <div style="font:bold 22px Georgia,serif;color:#83334b;margin:22px 0 10px;">Detalle del pedido</div>
+      <table width="100%" cellspacing="0" cellpadding="8" style="border-collapse:collapse;font-size:12px;background:#fff;border:1px solid #eadbd7;">
+        <tr style="background:#83334b;color:white;text-align:left;"><th width="40%">Producto</th><th>Cant.</th><th align="right">P. unit.</th><th align="right">Importe</th></tr>
+        {{#productos}}
+        <tr><td style="border-bottom:1px solid #eadbd7;"><strong>{{nombre}}</strong><br><span style="color:#705e5c;font-size:11px;">{{unidad}}</span></td><td align="center" style="border-bottom:1px solid #eadbd7;">{{cantidad}}</td><td align="right" style="border-bottom:1px solid #eadbd7;">{{precio}}</td><td align="right" style="border-bottom:1px solid #eadbd7;color:#83334b;"><strong>{{importe}}</strong></td></tr>
+        {{/productos}}
+      </table>
+      <table role="presentation" width="100%" cellspacing="0" cellpadding="14" style="margin-top:14px;background:#a84964;color:white;border-radius:9px;"><tr><td style="font-size:13px;font-weight:bold;">TOTAL REFERENCIAL</td><td align="right" style="font-size:23px;font-weight:bold;">{{total}}</td></tr></table>
+      <p style="font-size:12px;color:#705e5c;">Pago y costo de entrega por confirmar. No se ha registrado ningún pago.</p>
+      <div style="font:bold 22px Georgia,serif;color:#83334b;margin:20px 0 10px;">Personalización y observaciones</div>
+      <div style="padding:14px;background:white;border:1px solid #eadbd7;border-radius:8px;white-space:pre-wrap;overflow-wrap:anywhere;word-wrap:break-word;font-size:14px;line-height:1.6;">{{detalles}}</div>
+      <div style="margin-top:24px;padding:22px 10px;text-align:center;background:#f9eaf0;border-radius:10px;color:#83334b;"><div style="font:bold 23px Georgia,serif;">&#9825; Gracias por tu preferencia &#9825;</div><p style="font-size:13px;margin:8px 0 0;">Hecho con amor para endulzar tus momentos.</p></div>
+      <p style="font-size:11px;color:#705e5c;text-align:center;">Detalle de solicitud de pedido · No es un comprobante tributario.</p>
+    </td></tr>
+  </table>
+</div>

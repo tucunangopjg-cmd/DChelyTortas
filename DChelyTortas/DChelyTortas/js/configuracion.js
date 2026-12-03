@@ -7,6 +7,6 @@ const ConfiguracionPedidos = Object.freeze({
     }
 });
 const ContactoTienda = Object.freeze({
-    whatsapp: '51948548231',
+    whatsapp: '51963856430',
     
 });
